@@ -836,3 +836,29 @@ p { margin: 0 0 1em; }
   border-color: #0a66c2;
   color: #ffffff;
 }
+.btn-mail {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: #f5f3ef;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-mail:hover {
+  background-color: #d9532f;
+  border-color: #d9532f;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.mail-icon {
+  flex-shrink: 0;
+}
