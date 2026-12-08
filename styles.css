@@ -818,3 +818,21 @@ p { margin: 0 0 1em; }
 .linkedin-icon {
   flex-shrink: 0;
 }
+.nav-linkedin-icon {
+  margin-top: 0;
+  margin-left: 8px;
+  padding: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  justify-content: center;
+  gap: 0;
+  color: #1f1f1f;
+  border-color: rgba(31, 31, 31, 0.25);
+}
+
+.nav-linkedin-icon:hover {
+  background-color: #0a66c2;
+  border-color: #0a66c2;
+  color: #ffffff;
+}
